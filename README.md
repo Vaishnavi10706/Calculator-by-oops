@@ -3,21 +3,23 @@
 A simple Calculator application built in Python using Object-Oriented Programming (OOP) concepts.
 This project demonstrates how core OOP principles like classes, objects, and methods can be used to implement basic arithmetic operations.
 
+---
 
 ## 📌 Features
 
-- ➕ Addition
+- Addition
 
-- ➖ Subtraction
+- Subtraction
 
-- ✖️ Multiplication
+- Multiplication
 
-- ➗ Division
+- Division
 
-- 🧱 Clean OOP-based structure
+- Clean OOP-based structure
 
-- 🐍 Beginner-friendly Python code
+- Beginner-friendly Python code
 
+---
 
 ## 🛠️ Tech Stack
 
@@ -27,6 +29,7 @@ This project demonstrates how core OOP principles like classes, objects, and met
 
 - Methods: Encapsulation
 
+---
 
 ## 📂 Project Structure
 
@@ -36,6 +39,8 @@ Calculator-by-oops/
 ├── Calculator.py   # Main calculator program using OOP
 └── README.md       # Project documentation
 ```
+
+---
 
 ## 🚀 How to Run the Project
 
@@ -52,6 +57,8 @@ cd Calculator-by-oops
 python Calculator.py
 ```
 
+---
+
 ## 📖 Learning Outcomes
 
 - By working on this project, you’ll understand:
@@ -62,6 +69,7 @@ python Calculator.py
 
 - How OOP improves code readability and reusability
 
+---
 
 ## 🔮 Future Improvements (Optional)
 
@@ -73,6 +81,7 @@ python Calculator.py
 
 - Add unit tests
 
+---
 
 ## 👩‍💻 Author
 
@@ -80,4 +89,5 @@ python Calculator.py
 
 - GitHub: [@Vaishnavi10706](https://github.com/Vaishnavi10706)  
 
-- Passionate about Python, OOP concepts, and building beginner-friendly projects 🌱
+- P
+- assionate about Python, OOP concepts, and building beginner-friendly projects 🌱
