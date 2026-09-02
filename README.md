@@ -61,13 +61,13 @@ python Calculator.py
 
 ## 📖 Learning Outcomes
 
-- By working on this project, you’ll understand:
+1.  By working on this project, you’ll understand:
 
-- How to design a program using OOP principles
+2. How to design a program using OOP principles
 
-- How to structure logic inside classes and methods
+3. How to structure logic inside classes and methods
 
-- How OOP improves code readability and reusability
+4. How OOP improves code readability and reusability
 
 ---
 
