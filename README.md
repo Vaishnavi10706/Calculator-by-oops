@@ -23,11 +23,11 @@ This project demonstrates how core OOP principles like classes, objects, and met
 
 ## 🛠️ Tech Stack
 
-- Language: Python
+1. Language: Python
 
-- Concepts Used: Classes & Objects
+2. Concepts Used: Classes & Objects
 
-- Methods: Encapsulation
+3. Methods: Encapsulation
 
 ---
 
@@ -73,13 +73,13 @@ python Calculator.py
 
 ## 🔮 Future Improvements (Optional)
 
-- Add error handling for invalid inputs
+1. Add error handling for invalid inputs
 
-- Extend operations (modulus, power, square root)
+2. Extend operations (modulus, power, square root)
 
-- Create a GUI version using Tkinter
+3. Create a GUI version using Tkinter
 
-- Add unit tests
+4. Add unit tests
 
 ---
 
@@ -89,5 +89,4 @@ python Calculator.py
 
 - GitHub: [@Vaishnavi10706](https://github.com/Vaishnavi10706)  
 
-- P
-- assionate about Python, OOP concepts, and building beginner-friendly projects 🌱
+- Passionate about Python, OOP concepts, and building beginner-friendly projects 🌱
