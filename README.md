@@ -1,11 +1,11 @@
-## 🧮 Calculator using OOP (Python)
+## Calculator using OOP (Python)
 
 A simple Calculator application built in Python using Object-Oriented Programming (OOP) concepts.
 This project demonstrates how core OOP principles like classes, objects, and methods can be used to implement basic arithmetic operations.
 
 ---
 
-## 📌 Features
+## Features
 
 - Addition
 
@@ -21,7 +21,7 @@ This project demonstrates how core OOP principles like classes, objects, and met
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 1. Language: Python
 
@@ -31,7 +31,7 @@ This project demonstrates how core OOP principles like classes, objects, and met
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Calculator-by-oops/
@@ -42,7 +42,7 @@ Calculator-by-oops/
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Clone the repository
 ```
@@ -59,7 +59,7 @@ python Calculator.py
 
 ---
 
-## 📖 Learning Outcomes
+## Learning Outcomes
 
 1.  By working on this project, you’ll understand:
 
@@ -71,7 +71,7 @@ python Calculator.py
 
 ---
 
-## 🔮 Future Improvements (Optional)
+## Future Improvements (Optional)
 
 1. Add error handling for invalid inputs
 
@@ -83,10 +83,10 @@ python Calculator.py
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Vaishnavi**  
 
 - GitHub: [@Vaishnavi10706](https://github.com/Vaishnavi10706)  
 
-- Passionate about Python, OOP concepts, and building beginner-friendly projects 🌱
+- Passionate about Python, OOP concepts, and building beginner-friendly projects 
